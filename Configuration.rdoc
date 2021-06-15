@@ -24,6 +24,7 @@ Here you can config what words do you want to be used while the player is config
   yes-word: "yes"
   no-word: "no"
 
+=== Menus
 Here you can edit all the menus as you want, setting title, items, names, lores, etc.
   main-menu:
     title: '&8ChatBot menu'
@@ -171,3 +172,21 @@ Here you can edit all the menus as you want, setting title, items, names, lores,
         name: '&bBack to Main Menu'
         lore:
           - '&7Click here to go back'
+
+== messages.yml
+In messages and responses you can use placeholders like %prefix% or %player%, or use PlaceholderAPI.
+You should write a key.
+  author:
+Then you can add all the messages that you want to be answered.
+    messages:
+      - 'Who created the chatbot plugin'
+      - 'Who is the creator of the chatbot plugin'
+You can set a permission, so if a player with permission ask something, the bot will repsonse with a permission response, and if player has not permission, it will response with a no permission response.
+    permission: 'chatbot.author'
+Add no permission responses
+    no-permission-responses:
+      - '%prefix% &cYou don''t have permissions to ask that.'
+      - '%prefix% &cI won''t tell you'
+Add permission responses
+    permission-responses:
+      - '%prefix% &aThe author is @MatiRosen'
