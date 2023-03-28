@@ -6,11 +6,11 @@ Everything in this plugin is configurable editing the config.yml file. Here you 
 Configurate the prefix that will replace %prefix% placeholder.
   prefix: '&a&l[&6&lChatBot&a&l]'
 
-hex-formatting:
-  start-tag: '&#'
-  end-tag: ''
+  hex-formatting:
+    start-tag: '&#'
+    end-tag: ''
 
-update-checker: true
+  update-checker: true
 
 Select the language yml you want to use. By default, you can use 'en'(english) or 'es'(spanish). You can modify them as you want or create a new file using the name language-(your language).yml and setting this language here. For example, if you want to add a russian language file, you can create a new YAML file named language-ru.yml and set 'ru' here. Remember to keep the keys of the language file, only edit the messages.
   language: en
